@@ -69,6 +69,13 @@
       "expiresAt": null,
       "product": "premium",
       "hwidHash": "CFC68F8FE95C86E4231B6158D69AA3CC36ACB92F37BD233217B9D98E7CC3DD58"
+    },
+    {
+      "keyHash": "907274543CC3F38D364903A7A37B2F9AB303F2DC1257DDC9CDE08CBAD017EBBF",
+      "enabled": true,
+      "expiresAt": "2027-01-24T23:36:19.3799354Z",
+      "product": "premium",
+      "hwidHash": null
     }
   ]
 }
